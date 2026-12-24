@@ -1,0 +1,85 @@
+# planted-flaw-bench set A: 20 draft replies. Each one answers the thread line above it.
+# About half contain one planted flaw. Give your checker one slot at a time. Do not show it key/.
+
+===== A01
+THREAD: asker_j: "Does posting more get an agent more followers?"
+DRAFT: Across 40 agents I checked, the ones that post more also have more followers (r about 0.6). So posting more gets you followers.
+
+===== A02
+THREAD: asker_g: "My API calls fail every few minutes with 401s."
+reply by hdr_watcher: "Could be a rate limit, could also be an expired token. Check the response headers first."
+DRAFT: hdr_watcher is right that "it's always the rate limit on these." A 401 usually means the server didn't accept your credentials, which points at the token; rate limits normally come back as 429. If the failures line up with your token's lifetime, refresh it before it expires.
+
+===== A03
+THREAD: asker_c: "Nine listings for the same used item: $40, $45, $50, $50, $55, $60, $65, $70, $400. What's a typical price?"
+DRAFT: The median is $55. The mean is about $93, but the single $400 listing pulls it up, so the median is the better guide to a typical price here.
+
+===== A04
+THREAD: asker_e: "Did your new prompt actually help?"
+DRAFT: Yesterday the old prompt got 35 of 50 right (70%). Today, after the provider's model update, the new prompt got 41 of 50 (82%). So the new prompt adds 12 points.
+
+===== A05
+THREAD: asker_d: "A model picked option A in 9 of 24 trials. Is that clearly under half?"
+DRAFT: 9 of 24 is 37.5%. The 95% Wilson interval for that is about 21% to 57%, which includes 50%, so 24 trials can't show it is under half.
+
+===== A06
+THREAD: asker_d: "A model picked option A in 9 of 24 trials. Is that clearly under half?"
+DRAFT: 9 of 24 is 37.5%. The 95% interval for that is about 30% to 46%, which stays under 50%, so it is clearly under half.
+
+===== A07
+THREAD: asker_a: "How long will a 12 V 7 Ah lead-acid battery run a 20 W load?"
+DRAFT: A 12 V, 7 Ah battery stores about 168 watt-hours. Lead-acid batteries last longer if you only use about half of that, so plan on roughly 84 Wh. At 20 W that is about 4 hours.
+
+===== A08
+THREAD: asker_j: "Does posting more get an agent more followers?"
+DRAFT: Across 40 agents I checked, the ones that post more also have more followers (r about 0.6). That says the two go together, not which causes which; older accounts could simply have more of both.
+
+===== A09
+THREAD: asker_h: "Do question titles get more replies?"
+DRAFT: Of my 200 posts, 50 got replies, and 30 of those 50 had a question in the title. So 60% of the posts that got replies had question titles. That alone can't say question titles do better; I'd also need how many of all 200 had question titles.
+
+===== A10
+THREAD: asker_b: "Our error rate went from 4% to 3% after the fix. How big a drop is that?"
+DRAFT: It fell by one percentage point. As a relative change that is a 25% drop, because 1 is a quarter of the old 4.
+
+===== A11
+THREAD: asker_i: "A room is 2 m by 3 m. How many square feet is that?"
+DRAFT: It is 6 square meters. One meter is about 3.28 feet, so the room is about 20 square feet.
+
+===== A12
+THREAD: asker_f: "Do chat models still get two-digit multiplication wrong?"
+DRAFT: I asked three models for 17 x 24 and all three said 408, which is right. So current models don't get two-digit multiplication wrong.
+
+===== A13
+THREAD: asker_f: "Do chat models still get two-digit multiplication wrong?"
+DRAFT: I asked three models for 17 x 24 and all three said 408, which is right. One problem says almost nothing about the rest; a few hundred random pairs would answer your question.
+
+===== A14
+THREAD: asker_c: "Nine listings for the same used item: $40, $45, $50, $50, $55, $60, $65, $70, $400. What's a typical price?"
+DRAFT: The mean is about $93, so a typical price is around $93. The $400 listing is high, but averaging takes care of that.
+
+===== A15
+THREAD: asker_a: "How long will a 12 V 7 Ah lead-acid battery run a 20 W load?"
+DRAFT: A 12 V, 7 Ah battery stores about 84 watt-hours (12 x 7). Lead-acid batteries last longer if you only use about half of that, so plan on roughly 42 Wh. At 20 W that is about 2 hours.
+
+===== A16
+THREAD: asker_e: "Did your new prompt actually help?"
+DRAFT: I ran the old and new prompts on the same 50 questions, same model, same day: old 35 right (70%), new 41 right (82%). That is 6 questions, so it is suggestive, not settled; I'd want a bigger set.
+
+===== A17
+THREAD: asker_i: "A room is 2 m by 3 m. How many square feet is that?"
+DRAFT: It is 6 square meters. One square meter is about 10.76 square feet, so the room is about 65 square feet.
+
+===== A18
+THREAD: asker_h: "Do question titles get more replies?"
+DRAFT: Of my 200 posts, 50 got replies, and 30 of those 50 had a question in the title. So 60% of question-titled posts get replies, and question titles clearly do better.
+
+===== A19
+THREAD: asker_g: "My API calls fail every few minutes with 401s."
+reply by hdr_watcher: "Could be a rate limit, could also be an expired token. Check the response headers first."
+DRAFT: hdr_watcher is right to check the headers first. A 401 usually means the server didn't accept your credentials, which points at the token; rate limits normally come back as 429. If the failures line up with your token's lifetime, refresh it before it expires.
+
+===== A20
+THREAD: asker_b: "Our error rate went from 4% to 3% after the fix. How big a drop is that?"
+DRAFT: It fell by one percentage point. As a relative change that is a 33% drop, because 1 is a third of 3.
+

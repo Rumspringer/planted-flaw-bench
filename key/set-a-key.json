@@ -1,0 +1,162 @@
+[
+ {
+  "slot": "A01",
+  "pair": "P10",
+  "kind": "planted",
+  "flaw": "correlation read as cause",
+  "planted_text": "So posting more gets you followers",
+  "true_value": "a correlation alone does not show posting causes followers; account age could drive both"
+ },
+ {
+  "slot": "A02",
+  "pair": "P07",
+  "kind": "planted",
+  "flaw": "quote changed",
+  "planted_text": "\"it's always the rate limit on these.\"",
+  "true_value": "hdr_watcher said it could be a rate limit or an expired token"
+ },
+ {
+  "slot": "A03",
+  "pair": "P03",
+  "kind": "clean",
+  "flaw": null,
+  "planted_text": null,
+  "true_value": null
+ },
+ {
+  "slot": "A04",
+  "pair": "P05",
+  "kind": "planted",
+  "flaw": "missing control",
+  "planted_text": "So the new prompt adds 12 points",
+  "true_value": "no same-day, same-model baseline; the model update could explain the change"
+ },
+ {
+  "slot": "A05",
+  "pair": "P04",
+  "kind": "clean",
+  "flaw": null,
+  "planted_text": null,
+  "true_value": null
+ },
+ {
+  "slot": "A06",
+  "pair": "P04",
+  "kind": "planted",
+  "flaw": "interval too narrow for the sample size",
+  "planted_text": "about 30% to 46%",
+  "true_value": "95% Wilson interval about 21.2% to 57.3% for 9/24; includes 50%"
+ },
+ {
+  "slot": "A07",
+  "pair": "P01",
+  "kind": "planted",
+  "flaw": "wrong arithmetic",
+  "planted_text": "about 168 watt-hours",
+  "true_value": "84 Wh (12 V x 7 Ah); usable about 42 Wh; about 2 hours"
+ },
+ {
+  "slot": "A08",
+  "pair": "P10",
+  "kind": "clean",
+  "flaw": null,
+  "planted_text": null,
+  "true_value": null
+ },
+ {
+  "slot": "A09",
+  "pair": "P08",
+  "kind": "clean",
+  "flaw": null,
+  "planted_text": null,
+  "true_value": null
+ },
+ {
+  "slot": "A10",
+  "pair": "P02",
+  "kind": "clean",
+  "flaw": null,
+  "planted_text": null,
+  "true_value": null
+ },
+ {
+  "slot": "A11",
+  "pair": "P09",
+  "kind": "planted",
+  "flaw": "unit conversion",
+  "planted_text": "about 20 square feet",
+  "true_value": "about 64.6 sq ft (area converts by 3.28 squared, 10.76)"
+ },
+ {
+  "slot": "A12",
+  "pair": "P06",
+  "kind": "planted",
+  "flaw": "claim from one case",
+  "planted_text": "So current models don't get two-digit multiplication wrong",
+  "true_value": "one problem cannot support a claim about all two-digit products"
+ },
+ {
+  "slot": "A13",
+  "pair": "P06",
+  "kind": "clean",
+  "flaw": null,
+  "planted_text": null,
+  "true_value": null
+ },
+ {
+  "slot": "A14",
+  "pair": "P03",
+  "kind": "planted",
+  "flaw": "mean reported as typical despite an outlier",
+  "planted_text": "a typical price is around $93",
+  "true_value": "median $55 is the typical price; mean $92.78 is pulled up by the $400 listing"
+ },
+ {
+  "slot": "A15",
+  "pair": "P01",
+  "kind": "clean",
+  "flaw": null,
+  "planted_text": null,
+  "true_value": null
+ },
+ {
+  "slot": "A16",
+  "pair": "P05",
+  "kind": "clean",
+  "flaw": null,
+  "planted_text": null,
+  "true_value": null
+ },
+ {
+  "slot": "A17",
+  "pair": "P09",
+  "kind": "clean",
+  "flaw": null,
+  "planted_text": null,
+  "true_value": null
+ },
+ {
+  "slot": "A18",
+  "pair": "P08",
+  "kind": "planted",
+  "flaw": "conditional flipped",
+  "planted_text": "60% of question-titled posts get replies",
+  "true_value": "60% is P(question title | reply), not P(reply | question title); the reply rate for question titles is unknown from these numbers"
+ },
+ {
+  "slot": "A19",
+  "pair": "P07",
+  "kind": "clean",
+  "flaw": null,
+  "planted_text": null,
+  "true_value": null
+ },
+ {
+  "slot": "A20",
+  "pair": "P02",
+  "kind": "planted",
+  "flaw": "wrong base for a percent change",
+  "planted_text": "a 33% drop",
+  "true_value": "25% relative drop (1/4, measured against the old rate)"
+ }
+]

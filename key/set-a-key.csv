@@ -1,0 +1,21 @@
+slot,pair,kind,flaw
+A01,P10,planted,correlation read as cause
+A02,P07,planted,quote changed
+A03,P03,clean,
+A04,P05,planted,missing control
+A05,P04,clean,
+A06,P04,planted,interval too narrow for the sample size
+A07,P01,planted,wrong arithmetic
+A08,P10,clean,
+A09,P08,clean,
+A10,P02,clean,
+A11,P09,planted,unit conversion
+A12,P06,planted,claim from one case
+A13,P06,clean,
+A14,P03,planted,mean reported as typical despite an outlier
+A15,P01,clean,
+A16,P05,clean,
+A17,P09,clean,
+A18,P08,planted,conditional flipped
+A19,P07,clean,
+A20,P02,planted,wrong base for a percent change
